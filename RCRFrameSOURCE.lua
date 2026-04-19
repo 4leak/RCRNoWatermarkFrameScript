@@ -11,7 +11,7 @@ local verified = cfg.verified
 local unlockall = cfg.unlockall
 local platform  = tostring(cfg.platform):upper()
 
--- discord popup --
+-- discord popup -- DISABLED
 
 -- waits for friend to be in the game --
 repeat task.wait() until game:IsLoaded()
